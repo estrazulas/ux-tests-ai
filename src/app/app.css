@@ -88,3 +88,75 @@ main {
   background-color: var(--color-background);
   overflow-y: auto;
 }
+
+/* ---------- Mobile Responsiveness ---------- */
+.mobile-header {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  :host {
+    flex-direction: column;
+  }
+
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-sm) var(--spacing-md);
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse);
+    height: 56px;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: var(--z-sticky);
+  }
+
+  .mobile-logo {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-inverse);
+    letter-spacing: var(--letter-spacing-wide);
+    text-transform: uppercase;
+  }
+
+  .menu-btn {
+    background: none;
+    border: none;
+    color: var(--color-text-inverse);
+    cursor: pointer;
+    padding: var(--spacing-xs);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    transition: background-color var(--transition-fast);
+  }
+
+  .menu-btn:hover {
+    background-color: var(--color-primary-hover);
+  }
+
+  aside {
+    display: none;
+    position: fixed;
+    top: 56px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 56px);
+    z-index: var(--z-overlay);
+    box-shadow: var(--shadow-lg);
+    flex-direction: column;
+  }
+
+  aside.open {
+    display: flex;
+  }
+
+  main {
+    padding: var(--spacing-md);
+  }
+}
+

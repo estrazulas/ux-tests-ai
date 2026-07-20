@@ -4,10 +4,10 @@
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  background: var(--color-background);
+  background: var(--color-primary);
   font-family: var(--font-family-body);
   font-size: var(--font-size-base);
-  color: var(--color-text-primary);
+  color: var(--color-text-light);
   position: relative;
   overflow: hidden;
   padding: var(--spacing-lg);
@@ -110,7 +110,7 @@
   font-size: var(--font-size-4xl);
   font-weight: var(--font-weight-bold);
   letter-spacing: var(--letter-spacing-tight);
-  color: var(--color-text-primary);
+  color: var(--color-text-light);
   margin: 0 0 var(--spacing-lg);
   line-height: var(--line-height-tight);
 }
@@ -134,7 +134,7 @@
 .badge-text {
   font-size: var(--font-size-base);
   font-weight: var(--font-weight-semibold);
-  color: var(--color-text-secondary);
+  color: var(--color-text-light);
 }
 
 /* Details */
@@ -161,13 +161,14 @@
   font-family: var(--font-family-heading);
   font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
-  color: var(--color-text-primary);
+  color: var(--color-text-light);
 }
 
 .bank-name {
   font-size: var(--font-size-base);
   font-weight: var(--font-weight-regular);
-  color: var(--color-text-tertiary);
+  color: var(--color-text-light);
+  opacity: 0.8;
 }
 
 .detail-label {
@@ -176,7 +177,8 @@
   font-weight: var(--font-weight-semibold);
   letter-spacing: var(--letter-spacing-wide);
   text-transform: uppercase;
-  color: var(--color-text-tertiary);
+  color: var(--color-text-light);
+  opacity: 0.7;
 }
 
 .detail-grid {
@@ -200,7 +202,7 @@
   font-family: var(--font-family-body);
   font-size: var(--font-size-md);
   font-weight: var(--font-weight-medium);
-  color: var(--color-text-primary);
+  color: var(--color-text-light);
 }
 
 .transaction-id-box {
@@ -220,7 +222,8 @@
   font-family: var(--font-family-mono);
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-regular);
-  color: var(--color-text-tertiary);
+  color: var(--color-text-light);
+  opacity: 0.8;
   word-break: break-all;
   line-height: var(--line-height-relaxed);
 }
@@ -271,7 +274,7 @@
   background: color-mix(in srgb, var(--color-surface) 5%, transparent);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  color: var(--color-text-primary);
+  color: var(--color-text-light);
   font-family: var(--font-family-body);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
@@ -308,6 +311,6 @@
   font-weight: var(--font-weight-medium);
   letter-spacing: var(--letter-spacing-wide);
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--color-text-tertiary) 40%, transparent);
+  color: color-mix(in srgb, var(--color-text-light) 40%, transparent);
   margin: 0;
 }

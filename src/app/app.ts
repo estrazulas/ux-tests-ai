@@ -12,6 +12,15 @@ const STORAGE_KEY = 'theme';
 })
 export class App {
   protected readonly isDark = signal(false);
+  protected readonly isMenuOpen = signal(false);
+
+  protected toggleMenu(): void {
+    this.isMenuOpen.update((open) => !open);
+  }
+
+  protected closeMenu(): void {
+    this.isMenuOpen.set(false);
+  }
 
   constructor() {
     afterNextRender(() => {
