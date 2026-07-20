@@ -1,0 +1,24 @@
+<aside aria-label="Menu lateral">
+  <h1>Fazendo App</h1>
+
+  <nav>
+    <a routerLink="/pix" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Pix</a>
+  </nav>
+
+  <button
+    type="button"
+    class="theme-toggle"
+    [attr.aria-label]="isDark() ? 'Alternar para tema claro' : 'Alternar para tema escuro'"
+    (click)="toggleTheme()"
+  >
+    @if (isDark()) {
+      ☀️
+    } @else {
+      🌙
+    }
+  </button>
+</aside>
+
+<main>
+  <router-outlet />
+</main>
