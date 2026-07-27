@@ -2,7 +2,7 @@
 Atue como um Engenheiro Front-end Sênior especialista em Angular 21, acessibilidade e Design Systems.
 
 # OBJETIVO
-Analisar a imagem de alta fidelidade do Figma (@extrato-figma.png) e as especificações de layout (@figma-specs.txt) para gerar um Standalone Component Angular que renderize essa lista de transações.
+Analisar a imagem de alta fidelidade do Figma (@extrato-pix.png) e as especificações de layout (@figma-specs.txt) para gerar um Standalone Component Angular que renderize essa lista de transações.
 
 # DIRETRIZES TÉCNICAS
 1. **Arquitetura de Dados:** Crie um Standalone Component chamado `PixHistoryComponent`. Defina uma interface TypeScript para a transação (`id`, `title`, `amount`, `type`, `date`) e use um Signal com um array mockado de 3 transações para popular a tela.
